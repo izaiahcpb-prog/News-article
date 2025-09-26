@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Toronto’s Izaiah Black Finishes Sixth at U16 Ontario National Freestyle Championships</title>
+  <meta name="description" content="FICTION: Mock sports article — Toronto’s Izaiah Black’s fictional 6th-place finish at the U16 Ontario National Freestyle Championships.">
+  <meta property="og:title" content="Toronto’s Izaiah Black Finishes Sixth at U16 Ontario National Freestyle Championships">
+  <meta property="og:description" content="FICTION: Mock sports article — Toronto’s Izaiah Black’s fictional 6th-place finish at the U16 Ontario National Freestyle Championships.">
+  <meta property="og:type" content="article">
+  <meta property="og:image" content="https://example.com/og-image.png"> <!-- replace with hosted image -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <style>
+    body {
+      font-family: Georgia, "Times New Roman", serif;
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+      color: #111;
+      background: #fff;
+      line-height: 1.7;
+    }
+    header { margin-bottom: 25px; }
+    .publication { color: #666; font-size: 0.95rem; text-transform: uppercase; letter-spacing: 0.5px; }
+    h1 { font-size: 2rem; margin: 10px 0; line-height: 1.3; }
+    .byline { color: #555; font-size: 0.95rem; margin-bottom: 18px; }
+    .lead { font-size: 1.1rem; font-weight: bold; margin-bottom: 18px; }
+    figure { margin: 20px 0; }
+    .hero { width: 100%; max-height: 420px; object-fit: cover; }
+    figcaption { font-size: 0.9rem; color: #555; margin-top: 6px; }
+    article p { margin: 14px 0; }
+    ul { margin: 14px 0 14px 20px; }
+    blockquote { border-left: 4px solid #ccc; padding-left: 12px; color: #333; margin: 16px 0; font-style: italic; }
+    .sidebar { background: #f8f8f8; padding: 12px; border-radius: 6px; margin-top: 20px; border: 1px solid #eee; }
+    footer { margin-top: 40px; color: #666; font-size: 0.85rem; border-top: 1px solid #ddd; padding-top: 12px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="publication">Ontario Sports Tribune</div>
+    <h1>Toronto’s Izaiah Black Finishes Sixth at U16 Ontario National Freestyle Championships</h1>
+    <div class="byline">By Casey Murray — July 12, 2024 | Toronto, ON</div>
+  </header>
+
+  <figure>
+    <img src="hero.jpg" alt="Youth wrestler executing a single-leg takedown (fictional/stock image)" class="hero">
+    <figcaption>Action shot: Izaiah Black competes at the U16 Ontario National Freestyle Championships (fictional image for mock article).</figcaption>
+  </figure>
+
+  <article>
+    <p class="lead">Toronto, ON — In a weekend full of takedowns and tactical scrambling, 15-year-old Toronto native Izaiah Black battled through five matches to claim sixth place at the U16 Ontario National Freestyle Championships.</p>
+
+    <p>Competing out of the Toronto Wrestling Club, Black impressed with sharp low-single attacks and resilient defense on the mat. He opened pool competition with a decisive 7–2 win before falling narrowly in the quarterfinals. In the consolation rounds, he rallied with two strong victories before closing the weekend in sixth place overall.</p>
+
+    <p>“His conditioning was outstanding,” said coach Derek O’Malley. “Izaiah stayed composed after the loss and came back with the right adjustments. He’s learning how to finish late in matches.”</p>
+
+    <h3>Match highlights:</h3>
+    <ul>
+      <li>Pool Round 1: Black def. J. Reynolds (York) — 7–2.</li>
+      <li>Quarterfinal: Black lost to T. Nguyen (Ottawa) — 4–6.</li>
+      <li>Consolation Rd. 1: Black def. M. Santos (Hamilton) — 5–3.</li>
+      <li>Consolation Rd. 2: Black lost to A. Patel (London) — 2–4 (OT).</li>
+      <li>Placement Match: Black def. R. Lewis (Thunder Bay) — 8–6 (criteria), finishing sixth.</li>
+    </ul>
+
+    <p>Parents and teammates filled the Maple Leaf Arena, creating an energetic atmosphere. “He’s got the drive,” said Michelle Black, Izaiah’s mother. “He trains hard and keeps looking for ways to improve.”</p>
+
+    <blockquote>“He showed real mental toughness — the type that wins matches down the road,” Coach O’Malley added. “A top-six finish at a national-level event like this is a solid step forward.”</blockquote>
+
+    <div class="sidebar">
+      <strong>Tournament at a glance</strong>
+      <ul>
+        <li>Event: U16 Ontario National Freestyle Championships</li>
+        <li>Venue: Maple Leaf Arena, Toronto</li>
+        <li>Competitors: 128 (across weight classes)</li>
+        <li>Athlete: Izaiah Black — Age 15, Toronto Wrestling Club</li>
+        <li>Final placing: 6th</li>
+      </ul>
+    </div>
+
+    <p>Though he narrowly missed the podium, Black left the championships with valuable experience and momentum. His focus now shifts toward the fall training cycle and preparation for next season’s tournaments.</p>
+  </article>
+
+  <footer>
+    <p><em>Editor’s Note:</em> This article is a fictional, mock piece created for creative purposes only. It is not an actual news report.</p>
+    <p>© 2024 Ontario Sports Tribune (Fictional)</p>
+  </footer>
+</body>
+</html>
